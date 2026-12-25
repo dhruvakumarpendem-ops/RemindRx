@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Patient Appointment Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Patient Appointment and Follow-up Reminders</h1>
+    <p>Add visits and see which ones are coming up or missed.</p>
+  </header>
+
+  <main>
+    <form id="form">
+      <h2>Add appointment</h2>
+      <label>Patient name <input type="text" id="name" required></label>
+      <label>Phone number <input type="tel" id="phone" pattern="[0-9]{10}" title="Enter 10 digits" required></label>
+      <label>Visit type
+        <select id="type">
+          <option>Appointment</option>
+          <option>Follow-up</option>
+        </select>
+      </label>
+      <label>Date <input type="date" id="date" required></label>
+      <label>Time <input type="time" id="time" required></label>
+      <button type="submit">Save appointment</button>
+    </form>
+
+    <section>
+      <h2>Reminders</h2>
+      <p id="summary"></p>
+      <ul id="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
